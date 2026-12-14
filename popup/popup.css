@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 320px;
+  margin: 0;
+  padding: 12px;
+  font-size: 13px;
+  color: #1f1f1f;
+}
+h1 { font-size: 16px; margin: 0 0 8px; }
+h2 { font-size: 14px; margin: 12px 0 6px; }
+#status { color: #b45309; min-height: 18px; margin-bottom: 6px; }
+#stats { border: 1px solid #1f1f1f; border-radius: 4px; padding: 8px; margin-bottom: 8px; }
+#stats div { margin: 2px 0; }
+.controls { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; }
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 6px;
+  background: #f3f4f6;
+  border: 1px solid #1f1f1f;
+  border-radius: 4px;
+}
+button.active { background: #2563eb; border-color: #2563eb; color: #ffffff; }
+button:disabled { opacity: 0.5; cursor: default; }
+ul#notes { list-style: none; margin: 0; padding: 0; }
+ul#notes li { border: 1px solid #d1d5db; border-radius: 4px; padding: 8px; margin-bottom: 6px; }
+.note-head { font-weight: bold; }
+.note-meta { color: #6b7280; font-size: 11px; }
+.note-text { margin: 4px 0; white-space: pre-wrap; }
+.note-actions { display: flex; gap: 6px; }
+.note-actions button { padding: 4px 8px; }
+.empty { border: none; color: #6b7280; padding: 0; }
